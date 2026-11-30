@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "box.tapsi.libs"
-version = "0.9.9"
+version = "0.9.10"
 description = "utilities-starter"
 
 repositories {

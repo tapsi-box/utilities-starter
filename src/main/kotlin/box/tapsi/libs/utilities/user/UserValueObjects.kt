@@ -108,6 +108,7 @@ open class User(
     CabDriver("DRIVER"),
     CabCorporatePanel("CORPORATE"),
     TakerPanel("DELIVERY_TAKER_PANEL"),
+    OrderByPhone("ORDER_BY_PHONE"),
     ;
 
     companion object {
